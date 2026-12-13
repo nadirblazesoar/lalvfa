@@ -1,0 +1,52 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# ---------- Delphi ----------
+*.dcu
+*.dcp
+*.bpl
+*.dcu.*
+*.exe
+*.dll
+*.map
+*.rsm
+*.drc
+*.tds
+*.obj
+*.stat
+*.identcache
+*.local
+*.dsk
+*.tvsconfig
+*.otares
+*.~*
+*.bak
+__history/
+__recovery/
+Win32/
+Win64/
+Linux64/
+Debug/
+Release/
+
+# ---------- Free Pascal / Lazarus ----------
+*.o
+*.ppu
+*.a
+*.rst
+*.compiled
+*.or
+*.lps
+lib/
+backup/
+units/
+
+# ---------- MetaTrader 5 ----------
+*.ex5
+*.log
+
+# ---------- IDE / OS ----------
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+desktop.ini
+.DS_Store
